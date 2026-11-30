@@ -38,6 +38,17 @@ La licencia Creative Commons **no** se aplica al código. Si reutilizas código 
 
 Se entrega **sin ninguna garantía**.
 
+### Código de RadioPases
+
+Los libros *De Cero a Arquitecto: Python* y *Las Leyes de la Evidencia* muestran código
+de **RadioPases**, también como imagen en sus EPUB. Es GPL-3.0-or-later con un término
+adicional (sección 7, letra b, de la GPL versión 3). Quien redistribuya ese código, o una
+obra basada en él, debe conservar esta atribución de origen:
+
+> Basado en RadioPases, proyecto original de HJ8MEC.
+
+Las versiones modificadas deben indicar además que fueron modificadas, y la fecha.
+
 ## 3. Material de otras personas
 
 Nada de lo anterior cambia los derechos de sus autores.
@@ -62,6 +73,14 @@ El diseño del demodulador OQPSK sigue de cerca el de [meteor_demod](https://git
 
 Las bibliotecas que usa la aplicación, como predict4java, OkHttp, Kotlin y AndroidX, no se incluyen aquí y tienen sus propias licencias.
 
+### Libros sobre RadioPases
+
+RadioPases usa o consulta, sin que se incluyan aquí: GNU Radio y gr-satellites;
+satnogs-decoders y cubesat.cz/telemetry-beacons (formato de la telemetría de KOSTKA);
+SatNOGS DB; Python, NumPy, SciPy, Matplotlib, Pillow, PyEphem, FFmpeg y radioconda.
+Las direcciones de correo de equipos de satélites que aparecen en el código son los
+contactos que la aplicación usa para enviar reportes; úsalas solo para eso.
+
 ### Nombres y marcas
 
 Los nombres de productos, proyectos, satélites, organizaciones y marcas pertenecen a sus propietarios. Mencionarlos sirve para identificarlos y no implica relación ni respaldo.
@@ -69,6 +88,13 @@ Los nombres de productos, proyectos, satélites, organizaciones y marcas pertene
 ## 4. Ficción y estilo
 
 La Estación Heliópolis y sus personajes son ficción creada para el libro. El estilo rinde homenaje a la ciencia ficción clásica, sin usar personajes ni textos de obras ajenas.
+
+En *Las Leyes de la Evidencia*, la Estación Meridiana, la doctora Irene Vantor y NILO
+son ficción creada para el libro.
+
+Los libros se elaboraron con asistencia de inteligencia artificial. Las licencias se
+aplican en la medida en que la ley reconozca derechos sobre cada parte. No se hizo una
+búsqueda automática de coincidencias con otras obras.
 
 ## 5. Si crees que algo infringe tus derechos
 

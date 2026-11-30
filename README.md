@@ -22,6 +22,48 @@ Puedes leerlos, copiarlos, regalarlos, traducirlos y adaptarlos. Las condiciones
 
 Para descargar desde GitHub, abre el enlace y pulsa el botón **Download raw file**.
 
+### 2. De Cero a Arquitecto
+
+[<img src="de-cero-a-arquitecto/portada.jpg" alt="Portada de De Cero a Arquitecto" width="220">](de-cero-a-arquitecto/README.md)
+
+*Fundamentos matemáticos, lógica y programación avanzada.*
+
+- **Qué es:** Un curso de fundamentos escrito en **pseudocódigo**: no depende de ningún lenguaje de programación.
+- **Para quién:** Quien empieza desde cero, o programa pero quiere ordenar sus bases.
+- **Por qué:** Los lenguajes cambian; la lógica, las matemáticas discretas, los algoritmos y las estructuras de datos permanecen.
+
+[Ficha completa](de-cero-a-arquitecto/README.md) · [Descargar EPUB](de-cero-a-arquitecto/descargas/De-Cero-a-Arquitecto.epub) · [Descargar Markdown](de-cero-a-arquitecto/descargas/De-Cero-a-Arquitecto.md) · [Leer en la web](de-cero-a-arquitecto/leer/README.md)
+
+### 3. De Cero a Arquitecto: Python
+
+[<img src="de-cero-a-arquitecto-python/portada.jpg" alt="Portada de De Cero a Arquitecto: Python" width="220">](de-cero-a-arquitecto-python/README.md)
+
+*Python, matemáticas y algoritmos construyendo RadioPases.*
+
+- **Qué es:** Un libro de **Python con un proyecto real como hilo conductor**: RadioPases, una aplicación local que analiza grabaciones de satélites de radioaficionado y dice qué se recibió y con cuánta certeza.
+- **Para quién:** Quien quiere aprender Python haciendo algo que sirve, y para radioaficionados con curiosidad por lo que hay dentro de un decodificador.
+- **Por qué:** Muestra las herramientas, las matemáticas, la lógica y el orden en que se construyó la aplicación, con sus errores incluidos.
+
+[Ficha completa](de-cero-a-arquitecto-python/README.md) · [Descargar EPUB](de-cero-a-arquitecto-python/descargas/De-Cero-a-Arquitecto-Python.epub) · [Descargar Markdown](de-cero-a-arquitecto-python/descargas/De-Cero-a-Arquitecto-Python.md) · [Leer en la web](de-cero-a-arquitecto-python/leer/README.md)
+
+### 4. Las Leyes de la Evidencia
+
+[<img src="las-leyes-de-la-evidencia/portada.jpg" alt="Portada de Las Leyes de la Evidencia" width="220">](las-leyes-de-la-evidencia/README.md)
+
+*Crónica de cómo se construyó RadioPases.*
+
+- **Qué es:** Una **novela técnica**: ciencia ficción con diálogos socráticos, mezclada con el código real de RadioPases 7.4 y experimentos para ejecutar.
+- **Para quién:** Quien aprende mejor con una historia, y para quien quiere estudiar el código completo de una aplicación explicado paso a paso.
+- **Por qué:** Su tema de fondo es cómo distinguir una señal real de un falso positivo: qué se puede afirmar, con qué pruebas y cuándo hay que retractarse.
+
+[Ficha completa](las-leyes-de-la-evidencia/README.md) · [Descargar EPUB](las-leyes-de-la-evidencia/descargas/Las-Leyes-de-la-Evidencia.epub) · [Descargar Markdown](las-leyes-de-la-evidencia/descargas/Las-Leyes-de-la-Evidencia.md) · [Leer en la web](las-leyes-de-la-evidencia/leer/README.md)
+
+### Por dónde empezar con los libros 2, 3 y 4
+
+- **Nunca has programado:** empieza por el 2 y sigue con el 3.
+- **Ya programas y quieres Python aplicado:** ve al 3.
+- **Quieres la historia y el código completo de RadioPases:** lee el 4, que se entiende mejor después del 3.
+
 ## Cómo está organizado
 
 ```text
@@ -30,6 +72,9 @@ Libros/
 ├── LICENCIA.md           qué se puede hacer con cada cosa
 ├── CONTRIBUIR.md         cómo corregir o proponer mejoras
 ├── LICENCIAS/            textos de licencias de código
+├── de-cero-a-arquitecto/
+├── de-cero-a-arquitecto-python/
+├── las-leyes-de-la-evidencia/
 └── las-leyes-de-la-escucha/
     ├── README.md         ficha: qué, para qué, por qué y cómo
     ├── portada.jpg
