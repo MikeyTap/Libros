@@ -4,6 +4,8 @@ Libros técnicos en español, de **libre distribución**, para la comunidad de r
 
 Puedes leerlos, copiarlos, regalarlos, traducirlos y adaptarlos. Las condiciones son pocas y están en [LICENCIA.md](LICENCIA.md): citar al autor, indicar los cambios y compartir con la misma libertad.
 
+> **Antes de leer.** Las ideas de estos libros son del autor (HJ8MEC); los libros se realizaron con inteligencia artificial (Claude, de Anthropic). Pueden contener errores: léelos con cuidado, comprueba lo que vayas a usar y prueba el código antes de confiar en él.
+
 Este repositorio tiene tres secciones:
 
 | Sección | Qué hay |

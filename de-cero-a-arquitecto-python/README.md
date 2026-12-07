@@ -6,6 +6,8 @@
 
 [Catálogo](../README.md) · [Descargar EPUB](descargas/De-Cero-a-Arquitecto-Python.epub) · [EPUB ligero](descargas/De-Cero-a-Arquitecto-Python-texto.epub) · [Descargar Markdown](descargas/De-Cero-a-Arquitecto-Python.md) · [Leer en la web](leer/README.md)
 
+> **Antes de leer.** La idea de este libro es del autor (HJ8MEC); el libro se realizó con inteligencia artificial (Claude, de Anthropic). Puede contener errores: léelo con cuidado, comprueba lo que vayas a usar y prueba el código antes de confiar en él.
+
 ## Qué es
 
 Un libro de **Python con un proyecto real como hilo conductor**: RadioPases, una aplicación local que analiza grabaciones de satélites de radioaficionado y dice qué se recibió y con cuánta certeza.

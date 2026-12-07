@@ -6,6 +6,8 @@
 
 [Catálogo](../README.md) · [Descargar EPUB](descargas/Las-Leyes-de-la-Evidencia.epub) · [EPUB ligero](descargas/Las-Leyes-de-la-Evidencia-texto.epub) · [Descargar Markdown](descargas/Las-Leyes-de-la-Evidencia.md) · [Leer en la web](leer/README.md)
 
+> **Antes de leer.** La idea de este libro es del autor (HJ8MEC); el libro se realizó con inteligencia artificial (Claude, de Anthropic). Puede contener errores: léelo con cuidado, comprueba lo que vayas a usar y prueba el código antes de confiar en él.
+
 ## Qué es
 
 Una **novela técnica**: ciencia ficción con diálogos socráticos, mezclada con el código real de RadioPases 7.4 y experimentos para ejecutar.

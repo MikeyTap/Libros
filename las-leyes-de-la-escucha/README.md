@@ -6,6 +6,8 @@
 
 [Catálogo](../README.md) · [Descargar EPUB](descargas/Las-Leyes-de-la-Escucha.epub) · [Descargar Markdown](descargas/Las-Leyes-de-la-Escucha.md) · [Leer en la web](leer/README.md)
 
+> **Antes de leer.** La idea de este libro es del autor (HJ8MEC); el libro se realizó con inteligencia artificial (Claude, de Anthropic). Puede contener errores: léelo con cuidado, comprueba lo que vayas a usar y prueba el código antes de confiar en él.
+
 ## Qué es
 
 Un libro técnico escrito como relato. En la Estación Heliópolis, la doctora Irene Valcárcel enseña a Teseo, una inteligencia lógica, a entender pieza por pieza **HJ8MEC Radio**: una aplicación Android que recibe satélites con un receptor RTL-SDR conectado por USB. La aplicación solo escucha; no transmite.
