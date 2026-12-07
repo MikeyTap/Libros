@@ -4,7 +4,15 @@ Libros técnicos en español, de **libre distribución**, para la comunidad de r
 
 Puedes leerlos, copiarlos, regalarlos, traducirlos y adaptarlos. Las condiciones son pocas y están en [LICENCIA.md](LICENCIA.md): citar al autor, indicar los cambios y compartir con la misma libertad.
 
-## Catálogo
+Este repositorio tiene tres secciones:
+
+| Sección | Qué hay |
+|---|---|
+| [Libros](#libros-1) | Cuatro libros para leer o descargar |
+| [Antenas](antenas/README.md) | Tres planos para construir antenas UHF |
+| [Base de satélites](satelites/README.md) | Tabla de satélites y guía de escucha |
+
+## Libros
 
 ### 1. Las Leyes de la Escucha
 
@@ -64,6 +72,14 @@ Para descargar desde GitHub, abre el enlace y pulsa el botón **Download raw fil
 - **Ya programas y quieres Python aplicado:** ve al 3.
 - **Quieres la historia y el código completo de RadioPases:** lee el 4, que se entiende mejor después del 3.
 
+## Antenas
+
+[Colibrí 5](antenas/colibri-5.md) · [Yagi de 10 elementos](antenas/yagi-10-elementos.md) · [Hélice circular](antenas/helice-circular.md). Son diseños simulados, no medidos tras construirlos.
+
+## Base de satélites
+
+[Tabla de satélites](satelites/README.md) · [Guía de escucha](satelites/guia-de-escucha.md) · [CSV](satelites/base-satelites.csv). Estado de noviembre de 2026.
+
 ## Cómo está organizado
 
 ```text
@@ -74,6 +90,8 @@ Libros/
 ├── LICENCIAS/            textos de licencias de código
 ├── de-cero-a-arquitecto/
 ├── de-cero-a-arquitecto-python/
+├── antenas/              planos, imágenes y PDF
+├── satelites/            base de satélites y guía de escucha
 ├── las-leyes-de-la-evidencia/
 └── las-leyes-de-la-escucha/
     ├── README.md         ficha: qué, para qué, por qué y cómo
