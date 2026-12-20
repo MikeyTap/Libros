@@ -38,6 +38,10 @@ La licencia Creative Commons **no** se aplica al código. Si reutilizas código 
 
 Se entrega **sin ninguna garantía**.
 
+### Programas de las antenas
+
+Los programas de `antenas/yagi-5-perfil/` vienen de RadioPases y son GPL-3.0-or-later, con la misma atribución de origen de abajo.
+
 ### Código de RadioPases
 
 Los libros *De Cero a Arquitecto: Python* y *Las Leyes de la Evidencia* muestran código
