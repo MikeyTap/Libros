@@ -80,7 +80,7 @@ Para descargar desde GitHub, abre el enlace y pulsa el botón **Download raw fil
 
 ## Base de satélites
 
-[Tabla de satélites](satelites/README.md) · [Guía de escucha](satelites/guia-de-escucha.md) · [CSV](satelites/base-satelites.csv). Estado de noviembre de 2026.
+[Tabla de satélites](satelites/README.md) · [Guía de escucha](satelites/guia-de-escucha.md) · [CSV](satelites/base-satelites.csv). Actualizada en diciembre de 2026 con lo recibido y lo que lee RadioPases; el estado de cada satélite es el de noviembre.
 
 ## Cómo está organizado
 

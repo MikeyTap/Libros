@@ -47,6 +47,6 @@ En el navegador, entra en [Leer en la web](leer/README.md).
 
 Cómo citar:
 
-> *Las Leyes de la Evidencia* (2026). Licencia CC BY-SA 4.0. https://github.com/MikeyTap/Libros
+> *Las Leyes de la Evidencia*, de HJ8MEC (2026). Licencia CC BY-SA 4.0. https://github.com/MikeyTap/Libros
 
 Condiciones completas en [LICENCIA.md](../LICENCIA.md).

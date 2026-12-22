@@ -56,6 +56,6 @@ En el navegador, entra en [Leer en la web](leer/README.md).
 
 Cómo citar:
 
-> *De Cero a Arquitecto* (2026). Licencia CC BY-SA 4.0. https://github.com/MikeyTap/Libros
+> *De Cero a Arquitecto*, de HJ8MEC (2026). Licencia CC BY-SA 4.0. https://github.com/MikeyTap/Libros
 
 Condiciones completas en [LICENCIA.md](../LICENCIA.md).
