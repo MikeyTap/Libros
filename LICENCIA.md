@@ -57,6 +57,14 @@ Las versiones modificadas deben indicar además que fueron modificadas, y la fec
 
 Nada de lo anterior cambia los derechos de sus autores.
 
+### satnogs-decoders (AGPL-3.0)
+
+En *Las Leyes de la Evidencia*, `radiopases/kostka.py` (capítulo 10 y Códice) incluye nombres, orden y tipos de campos de
+telemetría derivados de [satnogs-decoders](https://gitlab.com/librespacefoundation/satnogs/satnogs-decoders), de Libre Space Foundation y colaboradores, reescritos en Python. Esas
+partes están bajo la **GNU Affero General Public License, versión 3**: [texto completo](LICENCIAS/AGPL-3.0-satnogs-decoders.txt).
+La GPL versión 3 permite combinarlas (sección 13), pero siguen bajo la AGPL: si ofreces una versión modificada como
+servicio en red, tienes que ofrecer su código a quienes lo usen.
+
 ### librtlsdr
 
 El controlador del receptor es un porte a Kotlin de [librtlsdr](https://github.com/osmocom/rtl-sdr), GPL versión 2 **o posterior**.
@@ -80,7 +88,7 @@ Las bibliotecas que usa la aplicación, como predict4java, OkHttp, Kotlin y Andr
 ### Libros sobre RadioPases
 
 RadioPases usa o consulta, sin que se incluyan aquí: GNU Radio y gr-satellites;
-satnogs-decoders y cubesat.cz/telemetry-beacons (formato de la telemetría de KOSTKA);
+cubesat.cz/telemetry-beacons (formato de la telemetría de KOSTKA);
 SatNOGS DB; Python, NumPy, SciPy, Matplotlib, Pillow, PyEphem, FFmpeg y radioconda.
 Las direcciones de correo de equipos de satélites que aparecen en el código son los
 contactos que la aplicación usa para enviar reportes; úsalas solo para eso.

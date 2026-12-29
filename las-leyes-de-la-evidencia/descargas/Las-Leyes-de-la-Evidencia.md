@@ -5,6 +5,8 @@ author: "Los constructores de RadioPases"
 lang: es
 ---
 
+> **Aviso de licencia.** `radiopases/kostka.py`, que se muestra en el capítulo 10 y en el Códice, incluye nombres, orden y tipos de campos de telemetría derivados de satnogs-decoders (Libre Space Foundation y colaboradores), reescritos en Python. Esas partes están bajo la licencia AGPL-3.0, no solo GPL. Origen: <https://gitlab.com/librespacefoundation/satnogs/satnogs-decoders>. Texto: <https://www.gnu.org/licenses/agpl-3.0.html>.
+
 # Prólogo
 
 ## Nota del cronista
