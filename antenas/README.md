@@ -1,6 +1,6 @@
 # Antenas
 
-Ocho planos para construir antenas. Cada uno tiene una página para leer en pantalla y su PDF para imprimir.
+Once planos para construir antenas. Cada uno tiene una página para leer en pantalla y su PDF para imprimir.
 
 | Antena | Para qué | PDF |
 |---|---|---|
@@ -12,6 +12,9 @@ Ocho planos para construir antenas. Cada uno tiene una página para leer en pant
 | [Yagi compacta Meteor, 4 elementos](meteor-yagi-4.md) | Imágenes Meteor, 137,1–137,9 MHz, cinta métrica (8,3 dBi calculados, sin construir) | [descargar](descargas/Meteor-Yagi-4-compacta.pdf) |
 | [Yagi cruzada Meteor, 3 elementos](meteor-cruzada-3.md) | Meteor con polarización circular derecha (7,6 dBic simulados, sin construir) | [descargar](descargas/Meteor-cruzada-3.pdf) |
 | [Prototipo 2](prototipo-2.md) | Dipolos cruzados con reflector, sin verificar | [descargar](descargas/Prototipo-2-cruzada.pdf) |
+| [Moxon-Yagi bibanda](moxon-yagi-bibanda.md) | 2 m y 70 cm con un cable (diseño de CE4IEY; 6,2 / 10,3 dBi calculados) | [descargar](descargas/Moxon-Yagi-bibanda.pdf) |
+| [Log periódica bibanda (tipo Elk)](log-periodica-bibanda.md) | 2 m y 70 cm con un cable, desarmable (medidas de PS8BR/PT2VM; 7,7 / 8,6 dBi calculados) | [descargar](descargas/Log-periodica-bibanda.pdf) |
+| [Dos Yagis cruzadas VHF/UHF](yagi-cruzada-satelite.md) | 2 m y 70 cm con dos cables (diseño de Norman Radio Workshop; 8,5 / 10,9 dBi calculados) | [descargar](descargas/Yagi-cruzada-satelite.pdf) |
 
 ## ¿Qué antena construyo?
 

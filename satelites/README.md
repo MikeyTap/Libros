@@ -1,6 +1,6 @@
 # Base de satélites
 
-59 satélites en 61 renglones (la ISS tiene uno por señal), ordenados por frecuencia. De ellos, **33 ya se recibieron** con esta estación (en algunos, solo una lectura tentativa o sin suma de comprobación: lo dice cada renglón). [Descargar la tabla (CSV)](base-satelites.csv) · [Guía de escucha](guia-de-escucha.md).
+61 satélites en 63 renglones (la ISS tiene uno por señal), ordenados por frecuencia. De ellos, **37 ya se recibieron** con esta estación (en algunos, solo una lectura tentativa o sin suma de comprobación: lo dice cada renglón). [Descargar la tabla (CSV)](base-satelites.csv) · [Guía de escucha](guia-de-escucha.md).
 
 > El «Estado» viene de la guía de **noviembre de 2026** y cambia con el tiempo; «—» quiere decir que ese satélite se añadió después y no se revisó en esa guía. «RadioPases lee» es lo que el programa sabe decodificar, no una garantía en cada pase. «Recibido aquí» es lo que salió de grabaciones reales de esta estación hasta diciembre de 2026.
 
@@ -49,10 +49,11 @@
 | RS58S (Monitor-3) | 435,290 | SSTV, Telemetría | Activo | 57180 | Telemetría y SSTV | Telemetría y SSTV parcial |
 | Geoscan-4 | 435,335 | Telemetría | — | 64892 | Telemetría | Telemetría con CRC |
 | NIGHTJAR | 435,350 | Paquetes | — | 60535 | Paquetes | Paquetes con CRC y mensaje |
+| AO-123 (ASRTU-1) | 435,400 | Voz FM | — | 61781 | Voces sin ruido | Voces del repetidor |
 | KOSEN-1 | 435,525 | Telemetría | — | 49402 | Tramas | — |
 | RS-44 | 435,605 | CW | Activo | 44909 | CW | — |
 | CAS-2T | 435,710 | CW | Activo | 41847 | CW | Telemetría CW (sin suma de comprobación) |
-| Geoscan-3 | 435,740 | Telemetría | — | 64893 | Telemetría | — |
+| Geoscan-3 | 435,740 | Telemetría | — | 64893 | Telemetría | Telemetría con CRC |
 | FO-29 | 435,795 | CW | Activo | 24278 | CW | — |
 | IO-86 | 435,880 | SSTV, Voz FM | Listado | 40931 | SSTV y voz | Voces del repetidor |
 | Geoscan-1 | 435,970 | Telemetría | — | 64880 | Telemetría | — |
@@ -63,20 +64,21 @@
 | Geoscan-5 | 436,660 | Telemetría | — | 64891 | Telemetría | Telemetría con CRC |
 | MARINA (OM9MAR) | 436,680 | CW, Telemetría | — | 69920 | Baliza CW y telemetría | Baliza CW y telemetría con CRC |
 | ROBUSTA-3A | 436,750 | Telemetría | — | 60243 | Tramas | — |
+| SO-50 | 436,795 | Voz FM | — | 27607 | Voces sin ruido | Voces del repetidor |
 | ARICA-2 | 436,830 | CW, Telemetría | — | 68796 | CW y tramas | Baliza CW (sin suma de comprobación) |
 | KOSTKA (OK0KST) | 436,870 | CW | Activo | 69935 | CW y 9k6 | CW tentativa y 9k6 sin CRC |
 | SO-127 (HADES-SA) | 436,875 | Telemetría | Activo* | 68446 | Imagen, telemetría y voz | Imagen SSDV, telemetría y voz |
 | UNNE-1B (HADES-E2) | 436,888 | CW, Telemetría | Activo* | 101101 | Telemetría y voz | Telemetría con CRC y voz |
 | LASARsat (OK0LSR) | 436,925 | CW | Activo | 62391 | CW | CW (lectura tentativa) |
 | Geoscan-6 | 436,940 | Telemetría | — | 64879 | Telemetría | Telemetría con CRC |
-| RS95S | 436,950 | SSTV | Activo | 67291 | Telemetría y SSTV | — |
+| RS95S | 436,950 | SSTV | Activo | 67291 | Telemetría y SSTV | Telemetría y SSTV |
 | CubeBel-2 | 436,990 | Telemetría | — | 57175 | Balizas y telemetría | Balizas con CRC (tras corregir bits) |
 | HC1PX | 437,050 | SSTV | Activo | 67279 | SSTV | — |
 | KENSAT | 437,070 | Telemetría | — | 100908 | Tramas | — |
 | LO-19 | 437,125 | CW | Incierto | 20442 | CW | — |
 | Luča-1 (RS90S) | 437,180 | SSTV, Telemetría | Activo | 67287 | Telemetría y SSTV | Telemetría |
 | CANVAS | 437,250 | Telemetría | — | 68635 | Balizas de telemetría | Telemetría con CRC |
-| RS18S | 437,350 | SSTV, Telemetría | Activo | 67290 | Telemetría y SSTV | Tramas con CRC |
+| RS18S | 437,350 | SSTV, Telemetría | Activo | 67290 | Telemetría y SSTV | Telemetría y SSTV |
 | SamSat-Ionosfera | 437,400 | Telemetría | — | 61784 | Tramas | — |
 | FO-126 (OrigamiSat-2) | 437,505 | CW, Telemetría | Activo | 68795 | CW | Telemetría CW (sin suma de comprobación) |
 | ISS SSTV (UHF) | 437,550 | SSTV | — | 25544 | SSTV | Imágenes SSTV |

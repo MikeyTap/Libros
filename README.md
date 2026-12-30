@@ -10,8 +10,8 @@ Este repositorio tiene tres secciones:
 
 | Sección | Qué hay |
 |---|---|
-| [Libros](#libros-1) | Cuatro libros para leer o descargar |
-| [Antenas](antenas/README.md) | Ocho planos para construir antenas |
+| [Libros](#libros-1) | Cinco libros para leer o descargar |
+| [Antenas](antenas/README.md) | Once planos para construir antenas |
 | [Base de satélites](satelites/README.md) | Tabla de satélites y guía de escucha |
 
 ## Libros
@@ -73,6 +73,18 @@ Para descargar desde GitHub, abre el enlace y pulsa el botón **Download raw fil
 - **Nunca has programado:** empieza por el 2 y sigue con el 3.
 - **Ya programas y quieres Python aplicado:** ve al 3.
 - **Quieres la historia y el código completo de RadioPases:** lee el 4, que se entiende mejor después del 3.
+
+### 5. Radio por satélite
+
+[<img src="radio-por-satelite/portada.jpg" alt="Portada de Radio por satélite" width="220">](radio-por-satelite/README.md)
+
+*Del primer pitido al primer contacto.*
+
+- **Qué es:** un manual ilustrado para empezar desde cero en la radio por satélite.
+- **Temas:** seguridad, pases, frecuencias, Doppler, antenas, polarización, manejo del radio, repetidores FM, imágenes SSTV, SDR y construcción de antenas.
+- **Para quién:** quien nunca ha escuchado un satélite y quiere lograrlo.
+
+[Descargar en PDF](radio-por-satelite/Radio-por-satelite.pdf)
 
 ## Antenas
 
