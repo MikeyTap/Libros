@@ -11,7 +11,7 @@ Este repositorio tiene tres secciones:
 | Sección | Qué hay |
 |---|---|
 | [Libros](#libros-1) | Cinco libros para leer o descargar |
-| [Antenas](antenas/README.md) | Once planos para construir antenas |
+| [Antenas](antenas/README.md) | Doce planos para construir antenas |
 | [Base de satélites](satelites/README.md) | Tabla de satélites y guía de escucha |
 
 ## Libros
@@ -88,7 +88,7 @@ Para descargar desde GitHub, abre el enlace y pulsa el botón **Download raw fil
 
 ## Antenas
 
-[Colibrí 5](antenas/colibri-5.md) · [Yagi de 10 elementos](antenas/yagi-10-elementos.md) · [Hélice circular](antenas/helice-circular.md) · [Yagi de 5 elementos para perfil metálico](antenas/yagi-5-perfil.md) · [ALCOTÁN 7](antenas/alcotan-7.md) · [Yagi compacta Meteor](antenas/meteor-yagi-4.md) · [Yagi cruzada Meteor](antenas/meteor-cruzada-3.md) · [Prototipo 2](antenas/prototipo-2.md). Son diseños simulados, salvo ALCOTÁN 7, que además tiene la ROE medida, y el prototipo 2, sin verificar.
+[Colibrí 5](antenas/colibri-5.md) · [Yagi de 10 elementos](antenas/yagi-10-elementos.md) · [Hélice circular](antenas/helice-circular.md) · [Yagi de 5 elementos para perfil metálico](antenas/yagi-5-perfil.md) · [ALCOTÁN 7](antenas/alcotan-7.md) · [Yagi compacta Meteor](antenas/meteor-yagi-4.md) · [Yagi cruzada Meteor](antenas/meteor-cruzada-3.md) · [Prototipo 2](antenas/prototipo-2.md) · [Bibanda de cinta métrica en 80 cm](antenas/bibanda-cinta-80cm.md). Son diseños simulados, salvo ALCOTÁN 7, que además tiene la ROE medida, y el prototipo 2, sin verificar.
 
 ## Base de satélites
 
